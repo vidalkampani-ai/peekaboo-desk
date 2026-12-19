@@ -3,9 +3,15 @@
     box-sizing: border-box;
 }
 body {
-    color: red;
+    color: black;
     text-align: center;
-    background-color: aquamarine;
+    background: repeating-linear-gradient(
+        45deg,
+        #f00,
+        #F00 20px,
+        #008000 20px,
+        #008000 40px
+    );
     margin: 0;
     padding: 6px 20px 6px 170px;
     font-family: 'Goudy Bookletter 1911', serif;
@@ -153,7 +159,31 @@ figcaption {
     padding-left: 30px;
     padding-right: 32px;
 }
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
 
-#left-drawer:hover {
+#left-drawer:hover, #left-drawer:focus-within {
     transform: translateX(-165px);
+}
+#right-drawer:hover, #right-drawer:focus-within {
+    transform: translateX(165px);
+}
+#top-drawer:hover, #top-drawer:focus-within {
+    transform: translateY(-160px);
+}
+#bottom-drawer {
+    top: 100px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
+}
+#bottom-drawer:hover, #bottom-drawer:focus-within {
+    transform: translateY(160px);
 }
